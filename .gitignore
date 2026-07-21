@@ -1,0 +1,26 @@
+# secrets
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+service-account*.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# node
+node_modules/
+dist/
+build/
+
+# os
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/
+.idea/
