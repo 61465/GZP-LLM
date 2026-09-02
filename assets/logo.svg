@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="gzpGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981">
+        <animate attributeName="stop-color" values="#10b981;#34d399;#f59e0b;#10b981" dur="6s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#f59e0b">
+        <animate attributeName="stop-color" values="#f59e0b;#10b981;#34d399;#f59e0b" dur="6s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    <radialGradient id="gzpGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(16,185,129,0.35)" />
+      <stop offset="70%" stop-color="rgba(16,185,129,0)" />
+    </radialGradient>
+  </defs>
+  <!-- Outer glow -->
+  <circle cx="50" cy="50" r="46" fill="url(#gzpGlow)" />
+  <!-- Ring -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="url(#gzpGrad)" stroke-width="3" />
+  <!-- Inner neural-net dots -->
+  <g fill="url(#gzpGrad)" opacity="0.85">
+    <circle cx="30" cy="35" r="3" />
+    <circle cx="70" cy="35" r="3" />
+    <circle cx="50" cy="50" r="4" />
+    <circle cx="30" cy="65" r="3" />
+    <circle cx="70" cy="65" r="3" />
+  </g>
+  <!-- Connecting lines -->
+  <g stroke="url(#gzpGrad)" stroke-width="1.2" opacity="0.5" fill="none">
+    <line x1="30" y1="35" x2="50" y2="50" />
+    <line x1="70" y1="35" x2="50" y2="50" />
+    <line x1="30" y1="65" x2="50" y2="50" />
+    <line x1="70" y1="65" x2="50" y2="50" />
+    <line x1="30" y1="35" x2="70" y2="65" />
+    <line x1="70" y1="35" x2="30" y2="65" />
+  </g>
+  <!-- Center label -->
+  <text x="50" y="90" font-family="Arial, sans-serif" font-weight="900" font-size="10" fill="url(#gzpGrad)" text-anchor="middle" letter-spacing="2">GZP</text>
+</svg>
